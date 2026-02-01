@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>3BHK Residential Interior Design – Golconda Site, Hyderabad | R Swetha Portfolio</title>
+  <link rel="icon" href="favicon.ico">
+  <link href="style.css" rel="stylesheet">
+</head>
+<body x-data="{ page: 'blog-single', darkMode: true, stickyMenu: false, navigationOpen: false, scrollTop: false }"
+    x-init="
+           if (localStorage.getItem('darkMode') === null) {
+             localStorage.setItem('darkMode', JSON.stringify(true));
+           }
+           darkMode = JSON.parse(localStorage.getItem('darkMode'));
+           $watch('darkMode', value => localStorage.setItem('darkMode', JSON.stringify(value)))"
+    :class="{ 'b eh': darkMode === true }"
+    :style="darkMode ? 'background:#18181b; color:#d1d5db;' : 'background:#f8fafc; color:#334155;'" style="background:#f8fafc; color:#334155;">
+  <header class="g s r vd ya cj" :class="{ 'hh sm _k dj bl ll' : stickyMenu }" @scroll.window="stickyMenu = (window.pageYOffset > 20) ? true : false" :style="darkMode ? 'background:#18181b;' : 'background:#e0e7ff;'" style="background:#e0e7ff;">
+    <div class="bb ze ki xn 2xl:ud-px-0 oo wf yf i">
+      <div class="vd to/4 tc wf yf">
+        <a href="index.html">
+          <img class="om" src="images/dark.png" alt="Logo Light" width="80" height="80" style="border-radius: 50%;" />
+          <img class="xc nm" src="images/light.png" alt="Logo Dark" width="80" height="80" style="border-radius: 50%;" />
+        </a>
+        <button class="po rc" @click="navigationOpen = !navigationOpen">
+          <span class="rc i pf re pd">
+            <span class="du-block h q vd yc">
+              <span class="rc i r s eh um tg te rd eb ml jl dl" :class="{ 'ue el': !navigationOpen }"></span>
+              <span class="rc i r s eh um tg te rd eb ml jl fl" :class="{ 'ue qr': !navigationOpen }"></span>
+              <span class="rc i r s eh um tg te rd eb ml jl gl" :class="{ 'ue hl': !navigationOpen }"></span>
+            </span>
+            <span class="du-block h q vd yc lf">
+              <span class="rc eh um tg ml jl el h na r ve yc" :class="{ 'sd dl': !navigationOpen }"></span>
+              <span class="rc eh um tg ml jl qr h s pa vd rd" :class="{ 'sd rr': !navigationOpen }"></span>
+            </span>
+          </span>
+        </button>
+      </div>
+      <div class="vd wo/4 sd qo f ho oo wf yf" :class="{ 'd hh rm sr td ud qg ug jc yh': navigationOpen }">
+        <nav>
+          <ul class="tc _o sf yo cg ep" style="margin-left: -48px; font-size: 1.25rem;">
+            <li><a href="index.html" class="xl">Home</a></li>
+            <li><a href="index.html#education" class="xl">Education</a></li>
+            <li><a href="index.html#skills" class="xl">Skills</a></li>
+            <li class="c i" x-data="{ dropdown: false }">
+              <a href="#" class="xl tc wf yf bg mk" @click.prevent="dropdown = !dropdown">
+                Projects
+                <svg :class="{ 'wh': dropdown }" class="th mm we fd pf" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+                  <path d="M233.4 406.6c12.5 12.5 32.8 12.5 45.3 0l192-192c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L256 338.7 86.6 169.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l192 192z" />
+                </svg>
+              </a>
+              <ul class="a" :class="{ 'tc': dropdown }">
+                <li><a href="apr.html" class="xl">(APR) 3BHK Villa Interior Design</a></li>
+                <li><a href="golconda.html" class="xl mk">3BHK Residential Interior - Golconda</a></li>
+                <li><a href="vv-nagar.html" class="xl">3BHK flat - VV Nagar, Kukatpally</a></li>
+              </ul>
+            </li>
+          </ul>
+        </nav>
+        <div class="tc wf ig pb no">
+          <div class="pc h io pa ra" :class="navigationOpen ? '!-ud-visible' : 'd'">
+            <label class="rc ab i">
+              <input type="checkbox" :checked="darkMode" @change="darkMode = !darkMode" class="pf vd yc uk h r za ab" />
+              <!-- Icon Sun -->
+              <svg x-show="!darkMode" class="th om" width="25" height="25" viewBox="0 0 25 25" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12.0908 18.6363C10.3549 18.6363 8.69 17.9467 7.46249 16.7192C6.23497 15.4916 5.54537 13.8268 5.54537 12.0908C5.54537 10.3549 6.23497 8.69 7.46249 7.46249C8.69 6.23497 10.3549 5.54537 12.0908 5.54537C13.8268 5.54537 15.4916 6.23497 16.7192 7.46249C17.9467 8.69 18.6363 10.3549 18.6363 12.0908C18.6363 13.8268 17.9467 15.4916 16.7192 16.7192C15.4916 17.9467 13.8268 18.6363 12.0908 18.6363ZM12.0908 16.4545C13.2481 16.4545 14.358 15.9947 15.1764 15.1764C15.9947 14.358 16.4545 13.2481 16.4545 12.0908C16.4545 10.9335 15.9947 9.8236 15.1764 9.00526C14.358 8.18692 13.2481 7.72718 12.0908 7.72718C10.9335 7.72718 9.8236 8.18692 9.00526 9.00526C8.18692 9.8236 7.72718 10.9335 7.72718 12.0908C7.72718 13.2481 8.18692 14.358 9.00526 15.1764C9.8236 15.9947 10.9335 16.4545 12.0908 16.4545ZM10.9999 0.0908203H13.1817V3.36355H10.9999V0.0908203ZM10.9999 20.8181H13.1817V24.0908H10.9999V20.8181ZM2.83446 4.377L4.377 2.83446L6.69082 5.14828L5.14828 6.69082L2.83446 4.37809V4.377ZM17.4908 19.0334L19.0334 17.4908L21.3472 19.8046L19.8046 21.3472L17.4908 19.0334ZM19.8046 2.83337L21.3472 4.377L19.0334 6.69082L17.4908 5.14828L19.8046 2.83446V2.83337ZM5.14828 17.4908L6.69082 19.0334L4.377 21.3472L2.83446 19.8046L5.14828 17.4908ZM24.0908 10.9999V13.1817H20.8181V10.9999H24.0908ZM3.36355 10.9999V13.1817H0.0908203V10.9999H3.36355Z" fill="#facc15"/>
+              </svg>
+              <!-- Icon Moon -->
+              <img x-show="darkMode" class="xc nm" src="images/icon-moon.svg" alt="Moon" style="width:25px;height:25px;" />
+            </label>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="gj do ir hj sp jr i pg" style="background: transparent; min-height:100vh; width:100vw; max-width:100vw; margin:0; padding:0; display:flex; flex-direction:column; align-items:stretch; justify-content:center; margin-top:10.0rem;">
+      <div class="tc _o" style="width:100%; display:flex; flex-direction:column; align-items:center; justify-content:center;">
+        <div class="animate_left jn/2" :style="darkMode ? 'background: #f8fafc; color: #18181b; border: 2px solid #6366f1; box-shadow: 0 4px 24px #e0e7ff55; width:95vw; max-width:95vw;' : 'background: #e0e7ff; color: #334155; border: 2px solid #6366f1; box-shadow: 0 4px 24px #e0e7ff55; width:95vw; max-width:95vw;'" style="border-radius: 1.5rem; padding: 0; margin-bottom:2rem; display:flex; flex-direction:column; align-items:center;">
+          
+          <div style="width:100%; background:rgba(99,102,241,0.07); padding:2.5rem 2.5rem 1.2rem 2.5rem; display:flex; flex-direction:column; align-items:center; border-bottom:1.5px solid #6366f1;">
+            <div style="display:flex; align-items:center; gap:1.2rem; margin-bottom:1.2rem; flex-wrap:wrap; justify-content:center; width:100%;">
+              <img src="images/icon-04.svg" alt="Project Icon" style="width:48px; height:48px; background:#e0e7ff; border-radius:50%; box-shadow:0 2px 8px #e0e7ff55; padding:0.5rem; border:2px solid #6366f1;" />
+              <h1 class="fk vj zp or kk wm wb" style="color:#3528e7; text-align:center; word-break:break-word; padding:0.5rem 0; width:100%;">3BHK Residential Interior Design – Golconda Site, Hyderabad</h1>
+            </div>
+            <div style="display:flex; align-items:center; gap:1.5rem; margin-bottom:0.2rem; flex-wrap:wrap; justify-content:center;">
+              <span style="display:flex; align-items:center; gap:0.5rem; color:#6366f1; font-weight:600;">
+                <img src="images/icon-calender.svg" alt="Calendar" style="width:22px; height:22px;" /> Dec 2025 – Jan 2026
+              </span>
+              <span style="display:flex; align-items:center; gap:0.5rem; color:#3528e7; font-weight:600;">
+                <img src="images/icon-man.svg" alt="Firm" style="width:22px; height:22px;" /> Associated with Tc & Sons
+              </span>
+            </div>
+          </div>
+
+          <div style="width:100%; padding:1.2rem 2.5rem 2rem 2.5rem; display:flex; flex-direction:column; align-items:center;">
+            <p class="fq" style="color:#334155; font-size:1.1rem; margin-bottom:1.2rem; text-align:center;">
+              Designed under <span style="color:#6366f1; font-weight:600;">Tc & Son’s Interiors</span>, this project represents a comprehensive design solution for a 3BHK residential apartment in Golconda. The design philosophy prioritized <span style="color:#6366f1; font-weight:600;">practicality and comfort</span>, tailored specifically to the client's lifestyle and storage needs rather than following passing decorative trends.
+            </p>
+
+            <ul style="list-style:none; padding:0; margin:1.5rem 0 1.2rem 0; text-align:left; max-width:900px; margin-left:auto; margin-right:auto;">
+              <li style="display:flex; align-items:flex-start; gap:0.7rem; margin-bottom:1rem;">
+                <span style="font-size:1.5rem; margin-top:2px;">📐</span>
+                <span style="color:#334155; font-size:1.08rem;"><b>Technical Documentation:</b> Developed detailed 2D AutoCAD drawings including furniture layouts, electrical/lighting plans, false ceilings, and specialized detailing for wardrobes and the kitchen.</span>
+              </li>
+              <li style="display:flex; align-items:flex-start; gap:0.7rem; margin-bottom:1rem;">
+                <span style="font-size:1.5rem; margin-top:2px;">🏗️</span>
+                <span style="color:#334155; font-size:1.08rem;"><b>3D Visualization:</b> Built a full-scale spatial model in SketchUp to ensure precise clearances and furniture alignment before execution.</span>
+              </li>
+              <li style="display:flex; align-items:flex-start; gap:0.7rem; margin-bottom:1rem;">
+                <span style="font-size:1.5rem; margin-top:2px;">💡</span>
+                <span style="color:#334155; font-size:1.08rem;"><b>Realistic Rendering:</b> Utilized V-Ray for photorealistic renders, applying accurate textures, materials, and lighting simulations to bridge the gap between concept and reality.</span>
+              </li>
+              <li style="display:flex; align-items:flex-start; gap:0.7rem; margin-bottom:1rem;">
+                <span style="font-size:1.5rem; margin-top:2px;">🏠</span>
+                <span style="color:#334155; font-size:1.08rem;"><b>Functional Integration:</b> The final outcome seamlessly integrates space planning with logical design flow, transforming storage requirements into aesthetic features.</span>
+              </li>
+            </ul>
+
+            <div style="margin:1.5rem 0 1rem 0; width:100%; display:flex; justify-content:center;">
+              <span style="display:inline-flex; align-items:center; gap:0.5rem; background:#e0e7ff; color:#3528e7; font-weight:600; border-radius:1rem; padding:0.7rem 1.5rem; font-size:1.08rem; box-shadow:0 2px 8px #e0e7ff55; border:2px solid #6366f1;">
+                <img src="images/icon-07.svg" alt="Skills" style="width:28px; height:28px;" />
+                Skills: AutoCAD, SketchUp, V-Ray, Lighting Design
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tc _o" style="margin-top:2rem; width:100%; display:flex; flex-direction:column; align-items:center; justify-content:center;">
+        <div class="animate_left jn/2" :style="darkMode ? 'background: #f8fafc; color: #18181b; border: 2px solid #6366f1; box-shadow: 0 4px 24px #e0e7ff55; width:95vw; max-width:95vw;' : 'background: #e0e7ff; color: #334155; border: 2px solid #6366f1; box-shadow: 0 4px 24px #e0e7ff55; width:95vw; max-width:95vw;'" style="border-radius: 1.5rem; padding: 0; margin-top:2.5rem; margin-bottom:2rem; display:flex; flex-direction:column; align-items:center;">
+  
+          <div style="width:100%; background:rgba(99,102,241,0.07); padding:1.5rem 2.5rem 1rem 2.5rem; display:flex; flex-direction:column; align-items:center; border-bottom:1.5px solid #6366f1;">
+            <h2 class="fk vj pr kk wm on/5 gq/2 bb _b" :style="darkMode ? 'color:#a5b4fc; width:100%;' : 'color:#3528e7; width:100%;'" style="display:flex; align-items:center; gap:0.7rem; text-align:center; justify-content:center;">
+              <img src="images/icon-05.svg" alt="Gallery" :style="darkMode ? 'background:#27272a; border:2px solid #6366f1; box-shadow:0 2px 8px #6366f155;' : 'background:#e0e7ff; border:2px solid #6366f1; box-shadow:0 2px 8px #e0e7ff55;'" style="width:32px; height:32px; border-radius:50%;" />
+              Project Gallery
+            </h2>
+          </div>
+
+          <div :style="darkMode ? 'background:#f8fafc;' : 'background:#e0e7ff;'" style="padding: 2rem; width: 100%; border-radius: 0 0 1.2rem 1.2rem;">
+            <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; width: 100%;">
+              
+              <div @click="selectedImage = 'images/gallery/golconda/1.png'; lightbox = true" 
+                  style="overflow: hidden; border-radius: 1rem; border: 2px solid #6366f1; cursor: pointer; transition: all 0.3s ease;">
+                <img src="images/gallery/golconda/1.png" alt="Render 1" 
+                    style="width: 100%; height: 250px; object-fit: cover; display: block; transition: transform 0.5s;" 
+                    onmouseover="this.style.transform='scale(1.08)'" onmouseout="this.style.transform='scale(1)'" />
+              </div>
+
+              <div @click="selectedImage = 'images/gallery/golconda/2.png'; lightbox = true" 
+                  style="overflow: hidden; border-radius: 1rem; border: 2px solid #6366f1; cursor: pointer; transition: all 0.3s ease;">
+                <img src="images/gallery/golconda/2.png" alt="Render 2" 
+                    style="width: 100%; height: 250px; object-fit: cover; display: block; transition: transform 0.5s;" 
+                    onmouseover="this.style.transform='scale(1.08)'" onmouseout="this.style.transform='scale(1)'" />
+              </div>
+
+              <div @click="selectedImage = 'images/gallery/golconda/3.png'; lightbox = true" 
+                  style="overflow: hidden; border-radius: 1rem; border: 2px solid #6366f1; cursor: pointer; transition: all 0.3s ease;">
+                <img src="images/gallery/golconda/3.png" alt="Render 3" 
+                    style="width: 100%; height: 250px; object-fit: cover; display: block; transition: transform 0.5s;" 
+                    onmouseover="this.style.transform='scale(1.08)'" onmouseout="this.style.transform='scale(1)'" />
+              </div>
+
+              <div @click="selectedImage = 'images/gallery/golconda/4.png'; lightbox = true" 
+                  style="overflow: hidden; border-radius: 1rem; border: 2px solid #6366f1; cursor: pointer; transition: all 0.3s ease;">
+                <img src="images/gallery/golconda/4.png" alt="Render 4" 
+                    style="width: 100%; height: 250px; object-fit: cover; display: block; transition: transform 0.5s;" 
+                    onmouseover="this.style.transform='scale(1.08)'" onmouseout="this.style.transform='scale(1)'" />
+              </div>
+
+              <div @click="selectedImage = 'images/gallery/golconda/5.png'; lightbox = true" 
+                  style="overflow: hidden; border-radius: 1rem; border: 2px solid #6366f1; cursor: pointer; transition: all 0.3s ease;">
+                <img src="images/gallery/golconda/5.png" alt="Render 5" 
+                    style="width: 100%; height: 250px; object-fit: cover; display: block; transition: transform 0.5s;" 
+                    onmouseover="this.style.transform='scale(1.08)'" onmouseout="this.style.transform='scale(1)'" />
+              </div>
+
+              <div @click="selectedImage = 'images/gallery/golconda/6.png'; lightbox = true" 
+                  style="overflow: hidden; border-radius: 1rem; border: 2px solid #6366f1; cursor: pointer; transition: all 0.3s ease;">
+                <img src="images/gallery/golconda/6.png" alt="Render 6" 
+                    style="width: 100%; height: 250px; object-fit: cover; display: block; transition: transform 0.5s;" 
+                    onmouseover="this.style.transform='scale(1.08)'" onmouseout="this.style.transform='scale(1)'" />
+              </div>
+
+            </div>
+          </div>
+        </div>
+        
+        <div style="width:100%; display:flex; justify-content:center; margin-bottom:2.5rem;">
+          <a href="index.html" class="vc ek rg lk gh sl ml il gi hi" style="margin-top:0; display:inline-block; background:#6366f1; color:#fff; border-radius:0.75rem; font-weight:600; box-shadow:0 2px 8px #6366f155;">&larr; Back to Home</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <script defer src="bundle.js"></script>
+</body>
+<div x-show="lightbox" 
+     x-transition.opacity.duration.300ms 
+     @keydown.escape.window="lightbox = false"
+     style="position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; background: rgba(0, 0, 0, 0.95); z-index: 99999; display: flex; align-items: center; justify-content: center; padding: 20px;"
+     x-cloak>
+  
+  <button @click="lightbox = false" 
+          style="position: absolute; top: 30px; right: 30px; color: white; font-size: 3rem; border: none; background: transparent; cursor: pointer; line-height: 1; transition: color 0.2s;"
+          onmouseover="this.style.color='#6366f1'" onmouseout="this.style.color='white'">
+    &times;
+  </button>
+  
+  <img :src="selectedImage" 
+       @click.away="lightbox = false"
+       style="max-width: 95%; max-height: 90%; border: 3px solid #6366f1; border-radius: 12px; box-shadow: 0 0 50px rgba(99, 102, 241, 0.3); object-fit: contain;">
+</div>
+</html>
